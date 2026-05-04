@@ -60,6 +60,17 @@ Interesse em desenvolvimento de jogos, testes de sistemas, integração entre ha
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" 
 />
 
+
+<img 
+    Align="left"
+    alt="Python"
+    title="Python"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+/>
+          
+
 <br/>
 <br/>
 
