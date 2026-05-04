@@ -1,16 +1,76 @@
-## Hi there 👋
+# Henrique Bertoldi
 
-<!--
-**HenriqueBertoIdi/HenriqueBertoIdi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**`Software Engineering Student | Hardware & Software Integration`**
 
-Here are some ideas to get you started:
+Acadêmico de Engenharia de Software com experiência em testes, validação e confiabilidade de equipamentos eletrônicos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente desenvolvendo projetos como:
+
+• Simulação funcional de Vending Machine na Unreal Engine 5 (Blueprint)  
+• API para robô autônomo de entregas (SafeDelivery)  
+
+Interesse em desenvolvimento de jogos, testes de sistemas, integração entre hardware e software e automação.
+
+---
+
+### 🤖 Linguagens e Tecnologias
+
+<img 
+    Align="left"
+    alt="HTML"
+    title="HTML"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+
+<img 
+    Align="left"
+    alt="CSS"
+    title="CSS"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+
+<img 
+    Align="left"
+    alt="JavaScript"
+    title="JavaScript"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+
+<img 
+    Align="left"
+    alt="Unreal Engine"
+    title="Unreal Engine"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unrealengine/unrealengine-original.svg" 
+/>
+
+<img 
+    Align="left"
+    alt="FastAPI"
+    title="FastAPI"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" 
+/>
+
+<br/>
+<br/>
+
+---
+
+### 📊 Estatísticas
+
+<p>
+  <img 
+    alt="GitHub Streak"
+    height="180"
+    src="https://streak-stats.demolab.com?user=HenriqueBertoIdi&theme=tokyonight"
+  />
+</p>
