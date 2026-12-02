@@ -1,16 +1,9 @@
-# Henrique Bertoldi
+Henrique Bertoldi
+Sou formado em Engenharia de Software pela UniCesumar e estou construindo meu portfólio de desenvolvimento de jogos.
+Estudo Unreal Engine 5 com Blueprints e estou aprendendo C++. Um dos meus projetos de estudo é simular o funcionamento de uma máquina de vendas na Unreal.
 
-**`Software Engineering Student | Hardware & Software Integration`**
-
-Acadêmico de Engenharia de Software com experiência em testes, validação e confiabilidade de equipamentos eletrônicos.
-
-Atualmente desenvolvendo projetos como:
-
-• Simulação funcional de Vending Machine na Unreal Engine 5 (Blueprint)  
-• API para robô autônomo de entregas (SafeDelivery)  
-
-Interesse em desenvolvimento de jogos, testes de sistemas, integração entre hardware e software e automação.
-
+Trabalho no suporte técnico da PowerVending, onde investigo falhas em máquinas de venda automática.
+Minha experiência com eletrônica, testes e integração entre hardware e software também fez parte do meu trabalho de conclusão de curso.
 ---
 
 ### 🤖 Linguagens e Tecnologias
